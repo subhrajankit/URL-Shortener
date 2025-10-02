@@ -1,4 +1,7 @@
-package com.example.urlShortener.reprository;
+package com.example.urlShortener.repository;
 
-public class UrlReprository {
+import org.springframework.data.jpa.repository.JpaRepository;
+import com.example.urlShortener.model.Url;
+
+public interface UrlRepository extends JpaRepository<Url, String> {
 }

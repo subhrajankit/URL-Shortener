@@ -1,2 +1,5 @@
-package com.example.urlShortener;public class UrlShotnerApplication {
+package com.example.urlShortener;
+
+public class UrlShotnerApplication {
+
 }
